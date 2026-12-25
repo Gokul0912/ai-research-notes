@@ -17,7 +17,7 @@ Notes for a small research effort on one laptop (RTX 4050, 6 GB): getting AI mod
 - Below 4 bits, retrieval accuracy drops before the memory savings are worth it. A 2-bit cache kept 4 of 12 answers; q4_0 kept 9.
 - BM25 retrieval matched long-context answers while sending about 30x fewer tokens to the model.
 - On Windows, a GPU that runs out of memory doesn't fail. It spills to system RAM and gets 10 to 25 times slower.
-- A local vision model plus arithmetic checks got 45 GST line items right and 0 wrong on 25 new invoice photos.
+- A local vision model plus arithmetic checks (v0.1.0) got 45 GST line items right and 0 wrong on 25 held-out synthetic invoice photos, and withheld the other 44. Accuracy on real invoices is not measured.
 
 ## In this repo
 
